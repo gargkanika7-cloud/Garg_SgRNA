@@ -1,0 +1,4 @@
+Dataset,Train / test guides,CrisprDA plain,CrisprDA auto,"Ours, scratch","Ours, pretrained (seeds 0 / 1 / 2)","Ours, pretrained (3-seed avg)"
+xCas,"32,077 / 5,661",0.8718,0.8732,0.8657,0.8578 / 0.8585 / 0.8589,0.8636
+SniperCas,"32,124 / 5,670",0.9439,0.9436,0.9422,0.9338 / 0.9324 / 0.9329,0.9365
+HypaCas9,"32,175 / 5,678",0.8951,0.8956,0.8933,0.8827 / 0.8824 / 0.8849,0.8876

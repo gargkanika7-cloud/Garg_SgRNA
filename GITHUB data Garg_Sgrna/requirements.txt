@@ -1,0 +1,10 @@
+# Core
+numpy
+scipy
+pandas
+scikit-learn
+torch
+matplotlib
+# Only for running the released CrisprDA weights (crisprda_predict.py)
+tensorflow
+# Tip: replace these with exact versions from your environment: pip freeze > requirements.txt

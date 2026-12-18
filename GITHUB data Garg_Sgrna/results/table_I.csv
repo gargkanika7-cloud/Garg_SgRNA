@@ -1,0 +1,8 @@
+Method,Data used,Model,Pretraining / transfer
+DeepCRISPR [4],genome-wide sgRNAs + labelled sets,deep model,"unsupervised pretraining, augmentation"
+DeepSpCas9 [5],HT_Cas9 (thousands of targets),CNN,fine-tuning for chromatin
+DeepHF [6],~50k guides per nuclease,RNN + features,none reported
+CRISPRon [7],"23,902 integrated gRNAs",deep model,data integration
+CrisprDA [8],17 datasets,CNN/Transformer-style,augmentation + label correction
+crisprHAL [15],bacterial datasets,deep model,machine transfer learning
+This work,WT → ten human-cell target sets,CNN–Transformer,"supervised, test-guide-excluded, three pretraining seeds"

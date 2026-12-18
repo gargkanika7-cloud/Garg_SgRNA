@@ -1,0 +1,12 @@
+Dataset,Train,Test,Role
+chari2015 (293T),"1,048",186,target
+xu2015 (HL60),"1,764",312,target
+doench2016 (hg19),"1,983",350,target
+doench2016plx (hg19),"1,983",350,target
+hart2016 Hct116,"3,603",636,target
+hart2016 HelaLib1,"3,617",639,target
+hart2016 HelaLib2,"3,268",577,target
+hart2016 Rpe1,"3,581",633,target
+CRISPRon,"9,002","1,589",target
+HT_Cas9,"10,659","1,881",target
+WT,"47,262","8,341",pretraining source

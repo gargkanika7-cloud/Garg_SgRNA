@@ -1,0 +1,8 @@
+A,B,Datasets,A − B,95% CI,A better on
+3-seed avg,CrisprDA plain,10,+0.0539,+0.0348 to +0.0732,10/10
+3-seed avg,CrisprDA auto,10,+0.0322,+0.0149 to +0.0502,9/10
+3-seed avg,"Scratch, 10 seeds, fixed features",10,+0.0381,+0.0217 to +0.0555,10/10
+3-seed avg,Selected scratch (validation),8 small,+0.0064,−0.0153 to +0.0267,6/8
+3-seed avg,"Scratch, 20 seeds","CRISPRon, HT_Cas9",+0.0062,−0.0005 to +0.0129,2/2
+3-seed avg,CrisprDA Automix (3 models),"CRISPRon, HT_Cas9",+0.0165,+0.0086 to +0.0242,2/2
+"Scratch, 20 seeds",CrisprDA Automix (3 models),"CRISPRon, HT_Cas9",+0.0103,+0.0037 to +0.0169,2/2
